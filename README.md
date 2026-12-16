@@ -11,3 +11,6 @@ An end-to-end data analytics project built using *Python, **MySQL, and **Power B
 * *Top Team:* Mumbai indians(most overall match wins in the dataset. )
 * *Toss Impact:* Most Teams prefer to field first after winning the toss and chasing teams show a higher win rate.
 * *Top Player:* AB de Villiers(most Player of the match awards in the dataset.)
+
+## Dashboard Preview
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/6564492d-5de3-4afa-8cf6-8e88e641bfd2" />
